@@ -19,7 +19,7 @@ export const domains: Domain[] = [
     experience: [
       { period: '2024', role: 'Senior Software Engineer / DevOps', organisation: 'SIRMEC', detail: 'Developed tools, automated workflows and analytical reporting for sales, packaging production and transportation operations.' },
       { period: '2023', role: 'DevOps Engineer / Senior Software Engineer', organisation: 'Vemar', detail: 'Built automation logic and interfaces across Python, Ruby and PHP services for connected residential and industrial environments.' },
-      { period: '2004—2019', role: 'Senior Software & Game Developer / Full-Stack Engineer', organisation: 'NewLand Games', detail: 'Delivered multi-platform web, mobile, desktop and distributed software; built Python, Java and data-intensive systems alongside high-performance interactive products.' },
+      { period: 'Various project periods', role: 'Software Engineer & Game Developer', organisation: 'NewLand Software and Games', detail: 'Delivered multi-platform web, mobile, desktop and distributed software through separate project engagements; built Python, Java and data-intensive systems alongside high-performance interactive products.' },
       { period: '2020—2022', role: 'Co-founder / Digital Transformation Initiative', organisation: 'Avanti il SUD', detail: 'Helped small businesses adopt e-commerce, workflow automation and digital operating models during a period of major disruption.' },
     ],
   },
@@ -33,7 +33,7 @@ export const domains: Domain[] = [
       { period: '2024—2025', role: 'DevOps Engineer', organisation: 'Green Solutions / Gruppo VGS', detail: 'Connected monitoring, access-control, notification and infrastructure systems for tunnel and industrial environments.' },
       { period: '2024', role: 'Senior Software Engineer / DevOps', organisation: 'SIRMEC', detail: 'Integrated workflows between commercial, production and transport departments to replace inconsistent manual hand-offs.' },
       { period: '2023', role: 'DevOps Engineer / Senior Software Engineer', organisation: 'Vemar', detail: 'Designed integrations across MQTT, Z-Wave, REST APIs and heterogeneous device ecosystems.' },
-      { period: '2004—2019', role: 'Senior Software & Game Developer / Full-Stack Engineer', organisation: 'NewLand Games', detail: 'Applied an architecture-first approach to scalable web services, data systems and multi-platform products.' },
+      { period: 'Various project periods', role: 'Software Engineer & Game Developer', organisation: 'NewLand Software and Games', detail: 'Applied an architecture-first approach to web services, data systems and multi-platform products through separate project engagements.' },
     ],
   },
   {
@@ -46,7 +46,7 @@ export const domains: Domain[] = [
       { period: '2024—2025', role: 'DevOps Engineer', organisation: 'Green Solutions / Gruppo VGS', detail: 'Managed Linux infrastructure and server-side automation for safety, surveillance, access-control and emergency-notification systems.' },
       { period: '2024', role: 'Senior Software Engineer / DevOps', organisation: 'SIRMEC', detail: 'Automated internal processes and supported application operations across Linux and Windows environments.' },
       { period: '2023', role: 'DevOps Engineer / Senior Software Engineer', organisation: 'Vemar', detail: 'Created Bash and Python automation for a headless Linux IoT environment and its connected services.' },
-      { period: '2004—2019', role: 'Senior Software & Game Developer / Full-Stack Engineer', organisation: 'NewLand Games', detail: 'Worked with CI/CD, version control and Linux environments to support reliable delivery of multi-platform software.' },
+      { period: 'Various project periods', role: 'Software Engineer & Game Developer', organisation: 'NewLand Software and Games', detail: 'Worked with version control and Linux environments to support delivery of multi-platform software through separate project engagements.' },
     ],
   },
   {
@@ -70,7 +70,7 @@ export const domains: Domain[] = [
     experience: [
       { period: '2024—2025', role: 'DevOps Engineer', organisation: 'Green Solutions / Gruppo VGS', detail: 'Supported tunnel, mining and industrial safety systems for gas, fire, flood and worker-safety scenarios, including real-time alerts and tracking.' },
       { period: '2023', role: 'DevOps Engineer / Senior Software Engineer', organisation: 'Vemar', detail: 'Integrated MQTT, Z-Wave, Raspberry Pi, Arduino and ESP devices with building and home-automation ecosystems.' },
-      { period: '2004—2019', role: 'Senior Software & Game Developer / Full-Stack Engineer', organisation: 'NewLand Games', detail: 'Worked with IoT setups and headless Linux systems, focusing on stability, performance and interoperability with legacy technologies.' },
+      { period: 'Various project periods', role: 'Software Engineer & Game Developer', organisation: 'NewLand Software and Games', detail: 'Worked with IoT setups and headless Linux systems across separate projects, focusing on stability, performance and interoperability with legacy technologies.' },
     ],
   },
   {
@@ -96,7 +96,7 @@ export const domains: Domain[] = [
       { period: '2025—Present', role: 'Senior Software Developer / AI Engineering & Software Architecture', organisation: 'Independent Software Engineering & AI Projects', detail: 'Designing AI-assisted workflows that help engineering teams reason about systems, automate repeatable work and preserve accountability.' },
       { period: '2024', role: 'Senior Software Engineer / DevOps', organisation: 'SIRMEC', detail: 'Built data-driven reporting and dashboards that established the operational-data foundation for better decision support and automation.' },
       { period: '2023', role: 'DevOps Engineer / Senior Software Engineer', organisation: 'Vemar', detail: 'Implemented predictive-maintenance logic and real-time device data handling across an integrated automation environment.' },
-      { period: '2004—2019', role: 'Senior Software & Game Developer / Full-Stack Engineer', organisation: 'NewLand Games', detail: 'Built data-oriented backend services and multi-platform applications, developing the systems engineering foundation used in current AI work.' },
+      { period: 'Various project periods', role: 'Software Engineer & Game Developer', organisation: 'NewLand Software and Games', detail: 'Built data-oriented backend services and multi-platform applications through separate project engagements, developing the systems-engineering foundation used in current AI work.' },
     ],
   },
 ];

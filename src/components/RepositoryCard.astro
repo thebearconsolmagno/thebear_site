@@ -10,7 +10,7 @@ interface Props {
   featured?: boolean;
   status?: string;
 }
-const { index, title, category, description, href, technologies, fork = false, featured = false, status = 'Completed project' } = Astro.props;
+const { index, title, category, description, href, technologies, fork = false, featured = false, status = 'Public repository' } = Astro.props;
 ---
 <article class:list={['repository-card', { featured }]} data-project data-category={category.toLowerCase()} data-search={`${title} ${category} ${description} ${technologies}`.toLowerCase()}>
   <div class="repository-top"><span>{index}</span><span class:list={[{ fork }, 'repository-kind']}>{fork ? 'Open-source fork' : status}</span></div>
