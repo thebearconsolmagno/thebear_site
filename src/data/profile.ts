@@ -1,6 +1,6 @@
 export const profile = {
   title: 'Senior Software Engineer | Software Architect',
-  specialties: 'Microservices · Distributed Systems · DevOps · AI Engineering · Industrial IoT',
+  specialties: 'Microservices & Distributed Systems · DevOps · AI Engineering',
   summary: [
     'I am a Senior Software Engineer and Software Architect with many years of experience across backend engineering, system architecture, microservices, Linux, DevOps, Platform Engineering and DevSecOps.',
     'My work connects software, infrastructure, security and Industrial IoT. More recently, I have expanded that foundation into AI Engineering, integrating LLMs, RAG and AI agents into practical engineering and operational workflows.',
