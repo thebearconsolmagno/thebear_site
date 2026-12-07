@@ -10,9 +10,9 @@ export const profile = {
 export const experience = [
   {
     period: 'May 2025—Present',
-    role: 'Independent Software Engineering & Technology Consulting',
-    organisation: 'Self-Employed · Italy',
-    detail: 'Selected software development and technical assignments across architecture, backend engineering, AI engineering, platform engineering, DevOps and industrial technology through an Italian Partita IVA.',
+    role: 'Senior Software Engineer & Technology Consultant',
+    organisation: 'Independent Software Engineering & AI Projects · Self-employed · Italy',
+    detail: 'Software architecture, backend services, microservices, distributed integrations, AI engineering, platform engineering, DevOps, cybersecurity and Industrial IoT solutions delivered through an Italian Partita IVA.',
   },
   {
     period: 'Sep 2024—Mar 2025',
@@ -30,12 +30,12 @@ export const experience = [
     period: 'Mar 2023—Dec 2023',
     role: 'Senior Software Engineer | DevOps Engineer',
     organisation: 'VEMAR',
-    detail: 'Backend services and distributed integrations across IoT devices, embedded platforms, Linux environments, MQTT, REST APIs and real-time operational data.',
+    detail: 'Microservices, backend automation and distributed integrations across IoT devices, embedded platforms, Linux environments, MQTT, REST APIs and real-time operational data.',
   },
   {
     period: '2020—2022',
     role: 'Co-Founder | Digital Transformation Initiative',
-    organisation: 'THE BEAR — Avanti il SUD',
+    organisation: 'Avanti il SUD',
     detail: 'Helped small businesses adopt e-commerce, workflow automation and practical digital operating models during the COVID-19 period.',
   },
   {
@@ -53,10 +53,10 @@ export const experience = [
 ];
 
 export const projectBasedExperience = {
-  period: 'Various project periods',
-  role: 'Software Engineer & Game Developer',
-  organisation: 'NewLand Software and Games',
-  detail: 'Developed software, games and multi-platform applications across separate project periods, including Python, Django, Flask, Java, Spring Boot, Linux, SQL and NoSQL systems.',
+  period: 'Mar 2004—Dec 2019 · Separate freelance engagements',
+  role: 'Project-Based Software Engineer & Game Developer',
+  organisation: 'NewLand Games',
+  detail: 'Delivered software, games and multi-platform applications through separate project engagements and alternative working schedules, using Python, Django, Flask, Java, Spring Boot, Linux, SQL and NoSQL systems.',
 };
 
 export const repositories = [
